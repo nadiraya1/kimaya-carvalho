@@ -1,4 +1,4 @@
-# Kimaya Carvalho Website
+# Website for Kimaya Carvalho
 
 A modern, responsive website developed for Kimaya Carvalho, a Somatic Experiencing® and BodyMind Therapy practitioner.
 
